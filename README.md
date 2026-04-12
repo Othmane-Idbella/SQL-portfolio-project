@@ -22,10 +22,6 @@ The project utilizes two primary datasets:
 * **Continental Trends**: Identified which continents recorded the highest death counts per capita.
 * **Global Vaccination Progress**: Analyzed the percentage of populations that received at least one vaccine dose using a rolling cumulative count.
 
-## How to Run
-1.  **Environment**: Ensure you have access to a SQL environment (e.g., MS SQL Server, PostgreSQL, or MySQL).
-2.  **Import Data**: Load your `CovidDeaths` and `CovidVaccinations` CSV files into your database.
-3.  **Execute Script**: Run the provided `.sql` file to generate the analysis and create the project views.
 
 ## Author
-* **Your Name** - [Link to Portfolio/LinkedIn]
+* **Your Name** - https://www.linkedin.com/in/othmane-idbella/
