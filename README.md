@@ -24,4 +24,4 @@ The project utilizes two primary datasets:
 
 
 ## Author
-* **Your Name** - https://www.linkedin.com/in/othmane-idbella/
+* **Othmane Idbella** - https://www.linkedin.com/in/othmane-idbella/
